@@ -112,6 +112,50 @@ td {
 tr:hover {
   background: #adabab;
 }
+/* AI USE SECTIONS START */
+.cta{
+    max-width:850px;
+    margin:50px auto;
+    text-align:center;
+}
+.mini-title{
+    color:#C8102E;
+    letter-spacing:4px;
+    font-size:14px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+.cta h2{
+    font-size:72px;
+    line-height:1;
+    font-weight:900;
+    color:#111;
+    margin-bottom:25px;
+}
+.desc{
+    font-size:20px;
+    line-height:1.8;
+    color:#666;
+    max-width:650px;
+    margin:0 auto 40px;
+}
+.cta button{
+    padding:18px 38px;
+    border:none;
+    border-radius:14px;
+    background:#f7b500;
+    font-size:18px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.35s;
+    margin-bottom: 20px;
+}
+.cta button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+/* AI USE SECTIONS END */
+
 /* footer section start */
 .footer{
     background:#000;
